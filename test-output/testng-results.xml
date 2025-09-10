@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results skipped="0" failed="0" ignored="0" total="2" passed="2">
+  <reporter-output>
+  </reporter-output>
+  <suite name="Suite" duration-ms="105576" started-at="2025-09-09T22:36:51 ADT" finished-at="2025-09-09T22:38:37 ADT">
+    <groups>
+    </groups>
+    <test name="Test" duration-ms="105576" started-at="2025-09-09T22:36:51 ADT" finished-at="2025-09-09T22:38:37 ADT">
+      <class name="AutifyTestNG">
+        <test-method status="PASS" signature="setUp()[pri:0, instance:AutifyTestNG@50d0686]" name="setUp" is-config="true" duration-ms="17434" started-at="2025-09-09T22:37:42 ADT" finished-at="2025-09-09T22:37:59 ADT">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method status="PASS" signature="verifyChildWindowTitle()[pri:0, instance:AutifyTestNG@50d0686]" name="verifyChildWindowTitle" duration-ms="36134" started-at="2025-09-09T22:37:59 ADT" finished-at="2025-09-09T22:38:35 ADT">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyChildWindowTitle -->
+        <test-method status="PASS" signature="tearDown()[pri:0, instance:AutifyTestNG@50d0686]" name="tearDown" is-config="true" duration-ms="1304" started-at="2025-09-09T22:38:35 ADT" finished-at="2025-09-09T22:38:37 ADT">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- AutifyTestNG -->
+      <class name="AutifyFeildValidation">
+        <test-method status="PASS" signature="setUp()[pri:0, instance:AutifyFeildValidation@7b69c6ba]" name="setUp" is-config="true" duration-ms="23961" started-at="2025-09-09T22:36:51 ADT" finished-at="2025-09-09T22:37:15 ADT">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method status="PASS" signature="verifyMandatoryFieldValidation()[pri:0, instance:AutifyFeildValidation@7b69c6ba]" name="verifyMandatoryFieldValidation" duration-ms="22169" started-at="2025-09-09T22:37:15 ADT" finished-at="2025-09-09T22:37:37 ADT">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyMandatoryFieldValidation -->
+        <test-method status="PASS" signature="tearDown()[pri:0, instance:AutifyFeildValidation@7b69c6ba]" name="tearDown" is-config="true" duration-ms="4083" started-at="2025-09-09T22:37:38 ADT" finished-at="2025-09-09T22:37:42 ADT">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- AutifyFeildValidation -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
